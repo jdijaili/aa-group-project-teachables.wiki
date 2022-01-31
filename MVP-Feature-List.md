@@ -25,6 +25,6 @@
 * Logged in users can edit urls for photos and videos linked to a project.
 * Logged in users can delete urls for photos and videos linked to a project.
 
-## 5. Searching projects by keyword
+## 6. Searching projects by keyword
 * All users can search for projects by keyword in title or introduction of the project.
 * Search will result in a list of projects that match the keyword. 
