@@ -6,7 +6,7 @@
 * Logged out users are directed to the splash page.
 
 
-Projects
-Commenting on projects
-Adding photos and videos to projects
-Searching projects by keyword
+* Projects
+* Commenting on projects
+* Adding photos and videos to projects
+* Searching projects by keyword
