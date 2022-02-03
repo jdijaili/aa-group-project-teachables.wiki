@@ -24,6 +24,7 @@
 | suppliesImage | varchar | |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
+* `userId` references `users` table
 * `categoryId` references `categories` table
 
 ## `steps`
