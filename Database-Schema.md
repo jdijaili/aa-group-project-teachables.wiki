@@ -1,0 +1,62 @@
+## `users`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| username | varchar | not null |
+| email | varchar | not null, unique |
+| hashedPassword | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+
+## `projects`
+| column name | data type | constraints|
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| userId | integer | not null |
+| title | varchar | not null |
+| description | text | not null |
+| categoryId | integer | not null |
+| views | integer | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `categoryId` references `categories` table
+
+## `steps`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| projectId | integer | not null |
+| type | varchar | not null |
+| title | text | not null |
+| description | text | not null |
+| image | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `projectId` references `projects` table
+
+
+## `comments`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| authorId | integer | not null |
+| projectId | integer | not null |
+| stepId | integer | not null |
+| reply | integer | not null |
+| type | varchar | not null |
+| content | text | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
+* `authorId` references `users` table
+* `projectId` references `projects` table
+
+
+## `categories`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| name| varchar | not null |
+| description | text | not null |
+| image | varchar | not null |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
