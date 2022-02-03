@@ -17,6 +17,9 @@
 | description | text | not null |
 | categoryId | integer | not null |
 | views | integer | not null |
+| favorites | integer | not null | 
+| suppliesText | text | |
+| suppliesImage | varchar | |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `categoryId` references `categories` table
@@ -26,10 +29,10 @@
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
 | projectId | integer | not null |
-| type | varchar | not null |
+| stepNumber | integer | not null |
 | title | text | not null |
 | description | text | not null |
-| image | varchar | not null |
+| image | varchar | |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
 * `projectId` references `projects` table
@@ -41,8 +44,8 @@
 | id | integer | not null, primary key |
 | authorId | integer | not null |
 | projectId | integer | not null |
-| stepId | integer | not null |
-| reply | integer | not null |
+| stepId | integer | |
+| reply | integer | |
 | type | varchar | not null |
 | content | text | not null |
 | createdAt | timestamp | not null |
@@ -57,6 +60,6 @@
 | id | integer | not null, primary key |
 | name| varchar | not null |
 | description | text | not null |
-| image | varchar | not null |
+| image | varchar | |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp | not null |
