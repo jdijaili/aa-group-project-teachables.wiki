@@ -1,3 +1,4 @@
+We divided our team of 4 people into pairs and rotated partners each day. Though each team member was to take on their own issues, the pairs indicated who to check in with first if stuck.
 # Monday
 Team 1: A & B
 Team 2: C & D
