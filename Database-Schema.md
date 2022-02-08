@@ -32,7 +32,7 @@
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
 | projectId | integer | not null |
-| stepNumber | integer | |
+| stepNumber | integer | not null |
 | title | text | not null |
 | description | text | not null |
 | image | varchar | |
